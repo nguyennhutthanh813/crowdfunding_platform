@@ -1,0 +1,22 @@
+{
+  "name": "fundviet-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FundViet - Do an goi von cong dong",
+  "scripts": {
+    "dev": "corepack pnpm --parallel -r dev",
+    "dev:backend": "corepack pnpm --filter fundviet-backend dev",
+    "dev:frontend": "corepack pnpm --filter fundviet-frontend dev",
+    "lint": "corepack pnpm -r lint",
+    "type-check": "corepack pnpm -r type-check"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.0",
+    "rimraf": "^6.0.0",
+    "turbo": "^2.4.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

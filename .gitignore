@@ -1,0 +1,44 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+dist
+.next
+out
+build
+.turbo
+.vercel
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+!**/.env.example
+
+# Runtime SQLite temporary files & local uploads
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDE & OS
+.vscode/settings.json
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.*cache
+
+# Logs & Misc
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage
+*.tsbuildinfo

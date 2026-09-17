@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Bỏ qua toàn bộ thư mục dữ liệu cục bộ tạm (.data/) — hệ thống chạy trực tiếp trên Supabase PostgreSQL
+.data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+uploads/*
+!uploads/.gitkeep
