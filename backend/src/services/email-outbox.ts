@@ -3,7 +3,8 @@ import { all, nowIso, run, type DbClient } from "../db/helpers.js";
 import { canEmailUser } from "./email-policy.js";
 import { sendNotificationEmail } from "./mailer.js";
 
-const MAX_ATTEMPTS = 2;
+const MAX_ATTEMPTS = 3;
+// TODO: hiện tại gửi mail trực tiếp theo batch nhỏ sau request, sau này nhiều user có thể tách worker riêng.
 
 // Cột tuỳ chọn trong user_settings quyết định người dùng có muốn nhận email loại này không.
 const PREFERENCE_BY_TYPE: Record<string, string> = {

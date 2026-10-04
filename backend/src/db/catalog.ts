@@ -1,4 +1,4 @@
-// Danh muc quyen co ban cho 4 vai tro
+// Danh sách vai trò & quyền mặc định, dùng để seed vào bảng roles / permissions / role_permissions.
 export type Scope = "SYSTEM" | "PROJECT";
 export type RoleCode = "MEMBER" | "ADMIN" | "CREATOR" | "COLLABORATOR";
 
