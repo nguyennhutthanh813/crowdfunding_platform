@@ -1,4 +1,5 @@
-// Xu ly tao don gop von tam thoi
+// Nghiệp vụ góp vốn All-or-Nothing: luôn tính lại tổng tiền bên server cho chắc, không tin số gửi từ client.
+// TODO: sau này nếu mở rộng giao hàng quốc tế thì tách bảng phí ship theo khu vực riêng.
 import { DomainError, all, insert, newId, notify, nowIso, one, run, tx, type DbClient } from "../db/helpers.js";
 import { loadViewer, pledgeBlocker } from "../rbac/rbac.js";
 import { bumpDailyStats } from "./stats.js";
