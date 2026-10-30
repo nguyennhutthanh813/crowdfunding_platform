@@ -41,7 +41,8 @@ export async function addComment(v: Viewer | null, bodyIn: Payload): Promise<Act
 
   if (!projectId) return { error: "Thiếu mã dự án." };
   if (!body) return { error: "Nội dung bình luận không được để trống." };
-  if (body.length > 1500) return { error: "Bình luận quá dài." };
+  // Tạm giữ giới hạn 2000 ký tự để tránh bình luận quá dài làm tốn token khi gọi AI kiểm duyệt
+  if (body.length > 2000) return { error: "Bình luận tối đa 2000 ký tự." };
 
   const db = getDb();
   const project = await one<{

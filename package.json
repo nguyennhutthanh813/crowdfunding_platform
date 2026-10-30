@@ -1,14 +1,21 @@
 {
-  "name": "fundviet-monorepo",
-  "version": "0.1.0",
+  "name": "fundviet-platform",
+  "version": "1.0.0",
   "private": true,
-  "description": "FundViet - Do an goi von cong dong",
+  "description": "FundViet - Nen tang goi von cong dong (Backend Express + Frontend Next.js)",
   "scripts": {
     "dev": "corepack pnpm --parallel -r dev",
     "dev:backend": "corepack pnpm --filter fundviet-backend dev",
     "dev:frontend": "corepack pnpm --filter fundviet-frontend dev",
+    "build": "corepack pnpm --filter fundviet-backend compile && corepack pnpm --filter fundviet-frontend build",
+    "build:backend": "corepack pnpm --filter fundviet-backend compile",
+    "build:frontend": "corepack pnpm --filter fundviet-frontend build",
     "lint": "corepack pnpm -r lint",
-    "type-check": "corepack pnpm -r type-check"
+    "type-check": "corepack pnpm -r type-check",
+    "db:reset": "corepack pnpm --filter fundviet-backend db:reset",
+    "db:sync-supabase": "corepack pnpm --filter fundviet-backend db:sync-supabase",
+    "cloudinary:sync": "corepack pnpm --filter fundviet-backend cloudinary:sync",
+    "test:backend": "corepack pnpm --filter fundviet-backend test"
   },
   "devDependencies": {
     "prettier": "^3.4.0",
