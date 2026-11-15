@@ -55,8 +55,10 @@ export function createApp() {
   app.use(express.json({ limit: "12mb" }));
   app.use(express.urlencoded({ extended: true, limit: "12mb" }));
 
-  // Phuc vu anh tinh tam duoi local
-  app.use("/v3", express.static(join(process.cwd(), "public", "v3")));
+  // Phục vụ ảnh mẫu và ảnh tải lên cục bộ khi chạy local chưa bật Cloudinary
+  const localV3Dir = join(process.cwd(), "public", "v3");
+  const staticV3Dir = existsSync(localV3Dir) ? localV3Dir : join(process.cwd(), "..", "frontend", "public", "v3");
+  app.use("/v3", express.static(staticV3Dir, { maxAge: "7d" }));
   if (env.isVercel) {
     app.use("/uploads", express.static(join(tmpdir(), "uploads"), { maxAge: "1d" }));
   }

@@ -30,7 +30,7 @@ import { Badge, Divider } from "@/components/ui/primitives";
 import { SmartImage } from "./smart-image";
 import { cn, formatDate, formatVnd } from "@/lib/utils";
 
-// Form gop von 3 buoc
+// Form góp vốn 3 bước: chọn quà -> add-on & địa chỉ VN -> xác nhận VNPAY Sandbox (giữ chỗ chưa trừ tiền ngay).
 export interface SavedCardItem {
   id: string;
   brand: string;
