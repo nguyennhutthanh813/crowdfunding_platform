@@ -28,7 +28,8 @@ import { Badge, Card, ProjectStatusBadge, RoleBadge } from "@/components/ui/prim
 import { SafeAvatar, SafeImage } from "./safe-media";
 import { cn, formatDate, timeAgo } from "@/lib/utils";
 
-// Giao dien nhan tin 1-1 ban dau
+// Khung nhắn tin 2 cột cố định chiều cao viewport để cuộn tin nhắn không bị trôi cả trang.
+// TODO: hiện đang đồng bộ tin nhắn bằng polling nhẹ, sau này nếu có thời gian có thể đổi sang WebSocket.
 interface ContactSearchResult {
   id: string;
   username: string;

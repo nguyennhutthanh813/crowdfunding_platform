@@ -226,7 +226,7 @@ export function WorkspaceShell({
         className={cn(
           "hidden shrink-0 flex-col border-r border-line bg-surface transition-[width] duration-200 lg:sticky lg:top-16 lg:flex",
           viewportLocked ? "h-full" : "lg:h-[calc(100dvh-4rem)]",
-          collapsed ? "w-[68px]" : "w-[260px]",
+          collapsed ? "w-[68px]" : "w-[252px]",
         )}
       >
         <div
