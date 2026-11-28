@@ -47,9 +47,9 @@ export const POSTGRES_TRIGGER_LIST: [string, string][] = [
   ["trg_pg_projects_touch", "projects"],
 ];
 
-// Chuyen luoc do bang va trigger sang PostgreSQL (tam ban dau)
+// Chuyển đổi lược đồ bảng, view và 26 trigger nghiệp vụ sang cú pháp PostgreSQL (Supabase).
 export function buildSupabasePostgresSchema(): string {
-  const triggerMatch = SCHEMA_SQL.search(/--\s*TRIGGER\b/i);
+  const triggerMatch = SCHEMA_SQL.search(/--\s*TRIGGER\b|CREATE\s+TRIGGER\b/i);
   let base = triggerMatch >= 0 ? SCHEMA_SQL.slice(0, triggerMatch) : SCHEMA_SQL;
 
   base = base

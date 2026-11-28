@@ -23,7 +23,8 @@ import {
   UserPlus,
 } from "lucide-react";
 import { toast } from "sonner";
-// Trang quan ly user cho admin
+// Quản lý tài khoản 4 vai trò (tạo/sửa/khóa/đặt lại mật khẩu/gán CTV).
+// Lưu ý giữ bảng cuộn ngang gọn để không vỡ layout ở màn hình laptop 1280px.
 import type { AdminUserDetail, AdminUserRow, AssignableProject } from "@/server/queries/admin";
 import {
   adminAssignCollaboratorAction,
