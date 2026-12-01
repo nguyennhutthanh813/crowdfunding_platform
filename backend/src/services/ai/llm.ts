@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { env, isLlmConfigured } from "../../config/env.js";
 
-// Goi DeepSeek API (dang thu nghiem)
+// Hàm gọi chung DeepSeek API (chuẩn OpenAI). Có cache tạm theo sha256 để đỡ tốn token,
+// nếu không có key hoặc lỗi mạng thì trả null để các module tự chuyển về bộ luật chạy tiếp.
 
 export type ChatRole = "system" | "user" | "assistant";
 export interface ChatMessage {
